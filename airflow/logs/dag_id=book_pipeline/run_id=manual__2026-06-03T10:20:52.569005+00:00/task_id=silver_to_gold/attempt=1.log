@@ -1,0 +1,61 @@
+[2026-06-03T11:18:41.316+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-03T11:18:41.412+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: book_pipeline.silver_to_gold manual__2026-06-03T10:20:52.569005+00:00 [queued]>
+[2026-06-03T11:18:41.419+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: book_pipeline.silver_to_gold manual__2026-06-03T10:20:52.569005+00:00 [queued]>
+[2026-06-03T11:18:41.419+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-03T11:18:41.431+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): silver_to_gold> on 2026-06-03 10:20:52.569005+00:00
+[2026-06-03T11:18:41.436+0000] {standard_task_runner.py:63} INFO - Started process 4646 to run task
+[2026-06-03T11:18:41.438+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'book_pipeline', 'silver_to_gold', 'manual__2026-06-03T10:20:52.569005+00:00', '--job-id', '62', '--raw', '--subdir', 'DAGS_FOLDER/book_pipeline_dag.py', '--cfg-path', '/tmp/tmp09gd09h4']
+[2026-06-03T11:18:41.440+0000] {standard_task_runner.py:91} INFO - Job 62: Subtask silver_to_gold
+[2026-06-03T11:18:41.494+0000] {task_command.py:426} INFO - Running <TaskInstance: book_pipeline.silver_to_gold manual__2026-06-03T10:20:52.569005+00:00 [running]> on host 42226a7b9d28
+[2026-06-03T11:18:41.578+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='book_pipeline' AIRFLOW_CTX_TASK_ID='silver_to_gold' AIRFLOW_CTX_EXECUTION_DATE='2026-06-03T10:20:52.569005+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-03T10:20:52.569005+00:00'
+[2026-06-03T11:18:41.579+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-03T11:18:41.591+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-03T11:18:41.592+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', "cd /opt/project && echo 'Starting silver_to_gold task for 2026-06-03' && python /opt/project/ingestion/batch/silver_to_gold.py --ingest-date 2026-06-03"]
+[2026-06-03T11:18:41.600+0000] {subprocess.py:86} INFO - Output:
+[2026-06-03T11:18:41.602+0000] {subprocess.py:93} INFO - Starting silver_to_gold task for 2026-06-03
+[2026-06-03T11:18:42.156+0000] {subprocess.py:93} INFO - /home/***/.local/lib/python3.12/site-packages/pyspark/bin/load-spark-env.sh: line 68: ps: command not found
+[2026-06-03T11:18:43.389+0000] {subprocess.py:93} INFO - Setting default log level to "WARN".
+[2026-06-03T11:18:43.389+0000] {subprocess.py:93} INFO - To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[2026-06-03T11:18:43.561+0000] {subprocess.py:93} INFO - 26/06/03 11:18:43 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-06-03T11:18:51.986+0000] {subprocess.py:93} INFO - Reading silver data from: /opt/project/data/silver (ingest_date=2026-06-03)
+[2026-06-03T11:18:51.986+0000] {subprocess.py:93} INFO - Preparing canonical trusted silver table (in-memory)
+[2026-06-03T11:18:51.986+0000] {subprocess.py:93} INFO - Building category_summary...
+[2026-06-03T11:18:51.986+0000] {subprocess.py:93} INFO - Building rating_summary...
+[2026-06-03T11:18:51.987+0000] {subprocess.py:93} INFO - Building inventory_summary (with low-stock logging)...
+[2026-06-03T11:18:51.987+0000] {subprocess.py:93} INFO - Low-stock sample (up to 20 rows):
+[2026-06-03T11:18:51.987+0000] {subprocess.py:93} INFO - +-----------+------------------+----------------+-----+
+[2026-06-03T11:18:51.987+0000] {subprocess.py:93} INFO - |ingest_date|category          |product_id      |stock|
+[2026-06-03T11:18:51.987+0000] {subprocess.py:93} INFO - +-----------+------------------+----------------+-----+
+[2026-06-03T11:18:51.987+0000] {subprocess.py:93} INFO - |2026-06-03 |Romance           |0072b94dfa30608e|1    |
+[2026-06-03T11:18:51.987+0000] {subprocess.py:93} INFO - |2026-06-03 |Historical Fiction|011674f4a3834b8d|4    |
+[2026-06-03T11:18:51.987+0000] {subprocess.py:93} INFO - |2026-06-03 |Nonfiction        |0268f149d014b389|1    |
+[2026-06-03T11:18:51.988+0000] {subprocess.py:93} INFO - |2026-06-03 |Default           |034829ffdd0a0aea|3    |
+[2026-06-03T11:18:51.988+0000] {subprocess.py:93} INFO - |2026-06-03 |Default           |04d858cdeeee0da4|3    |
+[2026-06-03T11:18:51.988+0000] {subprocess.py:93} INFO - |2026-06-03 |Add a comment     |04e43893e32f9d29|1    |
+[2026-06-03T11:18:51.988+0000] {subprocess.py:93} INFO - |2026-06-03 |Nonfiction        |06bab964fd536971|3    |
+[2026-06-03T11:18:51.988+0000] {subprocess.py:93} INFO - |2026-06-03 |Fiction           |06f6a57a6d532844|1    |
+[2026-06-03T11:18:51.988+0000] {subprocess.py:93} INFO - |2026-06-03 |Add a comment     |07806456878931bc|3    |
+[2026-06-03T11:18:51.988+0000] {subprocess.py:93} INFO - |2026-06-03 |Default           |07bb35158d9dd3d2|3    |
+[2026-06-03T11:18:51.988+0000] {subprocess.py:93} INFO - |2026-06-03 |Womens Fiction    |0812f54c93d726ce|4    |
+[2026-06-03T11:18:51.988+0000] {subprocess.py:93} INFO - |2026-06-03 |Philosophy        |08672cd59171d5e4|1    |
+[2026-06-03T11:18:51.989+0000] {subprocess.py:93} INFO - |2026-06-03 |Sports and Games  |08decd9664e5d56e|3    |
+[2026-06-03T11:18:51.989+0000] {subprocess.py:93} INFO - |2026-06-03 |Nonfiction        |09659d1639a1f978|1    |
+[2026-06-03T11:18:51.989+0000] {subprocess.py:93} INFO - |2026-06-03 |Sequential Art    |099fae4a0705d63b|1    |
+[2026-06-03T11:18:51.989+0000] {subprocess.py:93} INFO - |2026-06-03 |Nonfiction        |09a7b0b566ad6225|3    |
+[2026-06-03T11:18:51.989+0000] {subprocess.py:93} INFO - |2026-06-03 |Sequential Art    |09d26b5f819c6a36|1    |
+[2026-06-03T11:18:51.989+0000] {subprocess.py:93} INFO - |2026-06-03 |Nonfiction        |0baf71623648413a|3    |
+[2026-06-03T11:18:51.989+0000] {subprocess.py:93} INFO - |2026-06-03 |Nonfiction        |0bbc48294707ba96|3    |
+[2026-06-03T11:18:51.989+0000] {subprocess.py:93} INFO - |2026-06-03 |Humor             |0cb4856be3694a57|3    |
+[2026-06-03T11:18:51.989+0000] {subprocess.py:93} INFO - +-----------+------------------+----------------+-----+
+[2026-06-03T11:18:51.990+0000] {subprocess.py:93} INFO - only showing top 20 rows
+[2026-06-03T11:18:51.990+0000] {subprocess.py:93} INFO - 
+[2026-06-03T11:18:51.990+0000] {subprocess.py:93} INFO - Writing category_summary to: /opt/project/data/gold/analytics/category_summary
+[2026-06-03T11:18:51.990+0000] {subprocess.py:93} INFO - Writing rating_summary to: /opt/project/data/gold/analytics/rating_summary
+[2026-06-03T11:18:51.990+0000] {subprocess.py:93} INFO - Writing inventory_summary to: /opt/project/data/gold/analytics/inventory_summary
+[2026-06-03T11:18:51.990+0000] {subprocess.py:93} INFO - Silver -> Gold analytics pipeline completed successfully.
+[2026-06-03T11:18:52.387+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-06-03T11:18:52.388+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-03T11:18:52.412+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=book_pipeline, task_id=silver_to_gold, run_id=manual__2026-06-03T10:20:52.569005+00:00, execution_date=20260603T102052, start_date=20260603T111841, end_date=20260603T111852
+[2026-06-03T11:18:52.441+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-03T11:18:52.454+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-03T11:18:52.457+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

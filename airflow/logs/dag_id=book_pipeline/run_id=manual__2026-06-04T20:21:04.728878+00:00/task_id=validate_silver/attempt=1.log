@@ -1,0 +1,27 @@
+[2026-06-04T20:40:10.345+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-04T20:40:10.444+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: book_pipeline.validate_silver manual__2026-06-04T20:21:04.728878+00:00 [queued]>
+[2026-06-04T20:40:10.451+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: book_pipeline.validate_silver manual__2026-06-04T20:21:04.728878+00:00 [queued]>
+[2026-06-04T20:40:10.451+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-04T20:40:10.464+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): validate_silver> on 2026-06-04 20:21:04.728878+00:00
+[2026-06-04T20:40:10.468+0000] {standard_task_runner.py:63} INFO - Started process 633 to run task
+[2026-06-04T20:40:10.471+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'book_pipeline', 'validate_silver', 'manual__2026-06-04T20:21:04.728878+00:00', '--job-id', '68', '--raw', '--subdir', 'DAGS_FOLDER/book_pipeline_dag.py', '--cfg-path', '/tmp/tmppua6ir06']
+[2026-06-04T20:40:10.473+0000] {standard_task_runner.py:91} INFO - Job 68: Subtask validate_silver
+[2026-06-04T20:40:10.518+0000] {task_command.py:426} INFO - Running <TaskInstance: book_pipeline.validate_silver manual__2026-06-04T20:21:04.728878+00:00 [running]> on host 42226a7b9d28
+[2026-06-04T20:40:10.601+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='book_pipeline' AIRFLOW_CTX_TASK_ID='validate_silver' AIRFLOW_CTX_EXECUTION_DATE='2026-06-04T20:21:04.728878+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-04T20:21:04.728878+00:00'
+[2026-06-04T20:40:10.602+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-04T20:40:10.614+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-04T20:40:10.615+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', "cd /opt/project && echo 'Validating silver data for 2026-06-04' && python /opt/project/ingestion/batch/quality/validate_data.py --stage silver --ingest-date 2026-06-04"]
+[2026-06-04T20:40:10.621+0000] {subprocess.py:86} INFO - Output:
+[2026-06-04T20:40:10.623+0000] {subprocess.py:93} INFO - Validating silver data for 2026-06-04
+[2026-06-04T20:40:11.211+0000] {subprocess.py:93} INFO - /home/***/.local/lib/python3.12/site-packages/pyspark/bin/load-spark-env.sh: line 68: ps: command not found
+[2026-06-04T20:40:12.439+0000] {subprocess.py:93} INFO - Setting default log level to "WARN".
+[2026-06-04T20:40:12.440+0000] {subprocess.py:93} INFO - To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[2026-06-04T20:40:12.611+0000] {subprocess.py:93} INFO - 26/06/04 20:40:12 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-06-04T20:40:19.023+0000] {subprocess.py:93} INFO - Silver validation passed: 1000 records, 0 duplicates.
+[2026-06-04T20:40:19.025+0000] {subprocess.py:93} INFO - Silver validation completed successfully.
+[2026-06-04T20:40:19.422+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-06-04T20:40:19.423+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-04T20:40:19.450+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=book_pipeline, task_id=validate_silver, run_id=manual__2026-06-04T20:21:04.728878+00:00, execution_date=20260604T202104, start_date=20260604T204010, end_date=20260604T204019
+[2026-06-04T20:40:19.466+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-04T20:40:19.484+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-06-04T20:40:19.488+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

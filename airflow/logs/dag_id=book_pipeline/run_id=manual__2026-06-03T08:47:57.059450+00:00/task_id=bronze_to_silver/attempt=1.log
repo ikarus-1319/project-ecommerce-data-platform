@@ -1,0 +1,31 @@
+[2026-06-03T10:39:53.743+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-03T10:39:53.834+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: book_pipeline.bronze_to_silver manual__2026-06-03T08:47:57.059450+00:00 [queued]>
+[2026-06-03T10:39:53.840+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: book_pipeline.bronze_to_silver manual__2026-06-03T08:47:57.059450+00:00 [queued]>
+[2026-06-03T10:39:53.840+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-03T10:39:53.850+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): bronze_to_silver> on 2026-06-03 08:47:57.059450+00:00
+[2026-06-03T10:39:53.854+0000] {standard_task_runner.py:63} INFO - Started process 2921 to run task
+[2026-06-03T10:39:53.856+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'book_pipeline', 'bronze_to_silver', 'manual__2026-06-03T08:47:57.059450+00:00', '--job-id', '55', '--raw', '--subdir', 'DAGS_FOLDER/book_pipeline_dag.py', '--cfg-path', '/tmp/tmpx0vutjun']
+[2026-06-03T10:39:53.858+0000] {standard_task_runner.py:91} INFO - Job 55: Subtask bronze_to_silver
+[2026-06-03T10:39:53.903+0000] {task_command.py:426} INFO - Running <TaskInstance: book_pipeline.bronze_to_silver manual__2026-06-03T08:47:57.059450+00:00 [running]> on host 42226a7b9d28
+[2026-06-03T10:39:53.984+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='book_pipeline' AIRFLOW_CTX_TASK_ID='bronze_to_silver' AIRFLOW_CTX_EXECUTION_DATE='2026-06-03T08:47:57.059450+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-03T08:47:57.059450+00:00'
+[2026-06-03T10:39:53.985+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-03T10:39:53.996+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-03T10:39:53.996+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', "cd /opt/project && echo 'Starting bronze_to_silver task for 2026-06-03' && python /opt/project/ingestion/batch/bronze_to_silver.py --ingest-date 2026-06-03"]
+[2026-06-03T10:39:54.003+0000] {subprocess.py:86} INFO - Output:
+[2026-06-03T10:39:54.004+0000] {subprocess.py:93} INFO - Starting bronze_to_silver task for 2026-06-03
+[2026-06-03T10:39:54.517+0000] {subprocess.py:93} INFO - /home/***/.local/lib/python3.12/site-packages/pyspark/bin/load-spark-env.sh: line 68: ps: command not found
+[2026-06-03T10:39:55.758+0000] {subprocess.py:93} INFO - Setting default log level to "WARN".
+[2026-06-03T10:39:55.759+0000] {subprocess.py:93} INFO - To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[2026-06-03T10:39:55.929+0000] {subprocess.py:93} INFO - 26/06/03 10:39:55 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-06-03T10:39:59.416+0000] {subprocess.py:93} INFO - 26/06/03 10:39:59 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+[2026-06-03T10:40:05.198+0000] {subprocess.py:93} INFO - [Stage 0:>                                                        (0 + 16) / 16][Stage 2:>                                                          (0 + 1) / 1]                                                                                Reading bronze data from: /opt/project/data/bronze/ingest_date=2026-06-03
+[2026-06-03T10:40:05.204+0000] {subprocess.py:93} INFO - Transforming bronze -> silver...
+[2026-06-03T10:40:05.204+0000] {subprocess.py:93} INFO - Running data quality validations...
+[2026-06-03T10:40:05.205+0000] {subprocess.py:93} INFO - Writing silver parquet to: /opt/project/data/silver
+[2026-06-03T10:40:05.205+0000] {subprocess.py:93} INFO - Bronze -> Silver pipeline completed successfully.
+[2026-06-03T10:40:05.668+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-06-03T10:40:05.668+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-03T10:40:05.701+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=book_pipeline, task_id=bronze_to_silver, run_id=manual__2026-06-03T08:47:57.059450+00:00, execution_date=20260603T084757, start_date=20260603T103953, end_date=20260603T104005
+[2026-06-03T10:40:05.766+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-03T10:40:05.781+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-06-03T10:40:05.800+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

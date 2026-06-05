@@ -1,0 +1,21 @@
+# Core Data Processing
+pyspark==3.5.1
+pandas==2.2.2
+pyarrow==16.1.0
+
+# Web Scraping
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==4.9.4
+tqdm==4.66.1
+
+# Message Queue (for future streaming)
+# Orchestration (already in base image, but explicit here)
+apache-airflow==2.9.2
+psycopg2-binary==2.9.10
+python-dotenv==1.0.0
+
+# Development & Testing
+pytest==8.2.2
+black==24.4.2
+flake8==7.1.0

@@ -1,0 +1,54 @@
+[2026-06-03T08:18:16.804+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-03T08:18:16.887+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: book_pipeline.crawl_books manual__2026-06-03T00:00:00+00:00 [queued]>
+[2026-06-03T08:18:16.893+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: book_pipeline.crawl_books manual__2026-06-03T00:00:00+00:00 [queued]>
+[2026-06-03T08:18:16.893+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-03T08:18:16.904+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): crawl_books> on 2026-06-03 00:00:00+00:00
+[2026-06-03T08:18:16.908+0000] {standard_task_runner.py:63} INFO - Started process 777 to run task
+[2026-06-03T08:18:16.911+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'book_pipeline', 'crawl_books', 'manual__2026-06-03T00:00:00+00:00', '--job-id', '43', '--raw', '--subdir', 'DAGS_FOLDER/book_pipeline_dag.py', '--cfg-path', '/tmp/tmps3bmo3fs']
+[2026-06-03T08:18:16.913+0000] {standard_task_runner.py:91} INFO - Job 43: Subtask crawl_books
+[2026-06-03T08:18:16.961+0000] {task_command.py:426} INFO - Running <TaskInstance: book_pipeline.crawl_books manual__2026-06-03T00:00:00+00:00 [running]> on host 42226a7b9d28
+[2026-06-03T08:18:17.034+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='book_pipeline' AIRFLOW_CTX_TASK_ID='crawl_books' AIRFLOW_CTX_EXECUTION_DATE='2026-06-03T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-03T00:00:00+00:00'
+[2026-06-03T08:18:17.034+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-03T08:18:17.045+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-03T08:18:17.046+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', "cd /opt/project && echo 'Starting crawl_books task for 2026-06-03' && python /opt/project/ingestion/batch/crawl_books.py --ingest-date 2026-06-03"]
+[2026-06-03T08:18:17.052+0000] {subprocess.py:86} INFO - Output:
+[2026-06-03T08:18:17.053+0000] {subprocess.py:93} INFO - Starting crawl_books task for 2026-06-03
+[2026-06-03T08:19:22.580+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-06-03T08:19:22.581+0000] {subprocess.py:93} INFO -   File "/opt/project/ingestion/batch/scraping.py", line 26, in <module>
+[2026-06-03T08:19:22.581+0000] {subprocess.py:93} INFO -     with open(bronze_dir / "list_books.json", "w") as f:
+[2026-06-03T08:19:22.582+0000] {subprocess.py:93} INFO -          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-03T08:19:22.582+0000] {subprocess.py:93} INFO - PermissionError: [Errno 13] Permission denied: '/opt/project/data/bronze/list_books.json'
+[2026-06-03T08:19:22.626+0000] {subprocess.py:93} INFO - Using ingest date: 2026-06-03
+[2026-06-03T08:19:22.626+0000] {subprocess.py:93} INFO - Project root: /opt/project
+[2026-06-03T08:19:22.626+0000] {subprocess.py:93} INFO - Running script: /opt/project/ingestion/batch/scraping.py
+[2026-06-03T08:19:22.627+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-06-03T08:19:22.627+0000] {subprocess.py:93} INFO -   File "/opt/project/ingestion/batch/crawl_books.py", line 55, in <module>
+[2026-06-03T08:19:22.627+0000] {subprocess.py:93} INFO -     main()
+[2026-06-03T08:19:22.627+0000] {subprocess.py:93} INFO -   File "/opt/project/ingestion/batch/crawl_books.py", line 47, in main
+[2026-06-03T08:19:22.627+0000] {subprocess.py:93} INFO -     run_script(root_path / "ingestion" / "batch" / "scraping.py")
+[2026-06-03T08:19:22.627+0000] {subprocess.py:93} INFO -   File "/opt/project/ingestion/batch/crawl_books.py", line 22, in run_script
+[2026-06-03T08:19:22.627+0000] {subprocess.py:93} INFO -     subprocess.run(["python", str(script_path)], check=True)
+[2026-06-03T08:19:22.627+0000] {subprocess.py:93} INFO -   File "/usr/local/lib/python3.12/subprocess.py", line 571, in run
+[2026-06-03T08:19:22.627+0000] {subprocess.py:93} INFO -     raise CalledProcessError(retcode, process.args,
+[2026-06-03T08:19:22.627+0000] {subprocess.py:93} INFO - subprocess.CalledProcessError: Command '['python', '/opt/project/ingestion/batch/scraping.py']' returned non-zero exit status 1.
+[2026-06-03T08:19:22.634+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-06-03T08:19:22.634+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-03T08:19:22.645+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-06-03T08:19:22.648+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=book_pipeline, task_id=crawl_books, run_id=manual__2026-06-03T00:00:00+00:00, execution_date=20260603T000000, start_date=20260603T081816, end_date=20260603T081922
+[2026-06-03T08:19:22.661+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 43 for task crawl_books (Bash command failed. The command returned a non-zero exit code 1.; 777)
+[2026-06-03T08:19:22.706+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-06-03T08:19:22.723+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-03T08:19:22.727+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

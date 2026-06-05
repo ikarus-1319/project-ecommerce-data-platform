@@ -1,0 +1,62 @@
+[2026-06-03T10:09:48.220+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-03T10:09:48.324+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: book_pipeline.bronze_to_silver manual__2026-06-03T07:54:30.217753+00:00 [queued]>
+[2026-06-03T10:09:48.332+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: book_pipeline.bronze_to_silver manual__2026-06-03T07:54:30.217753+00:00 [queued]>
+[2026-06-03T10:09:48.333+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 3
+[2026-06-03T10:09:48.345+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): bronze_to_silver> on 2026-06-03 07:54:30.217753+00:00
+[2026-06-03T10:09:48.351+0000] {standard_task_runner.py:63} INFO - Started process 2013 to run task
+[2026-06-03T10:09:48.354+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'book_pipeline', 'bronze_to_silver', 'manual__2026-06-03T07:54:30.217753+00:00', '--job-id', '51', '--raw', '--subdir', 'DAGS_FOLDER/book_pipeline_dag.py', '--cfg-path', '/tmp/tmpskxbfxc6']
+[2026-06-03T10:09:48.356+0000] {standard_task_runner.py:91} INFO - Job 51: Subtask bronze_to_silver
+[2026-06-03T10:09:48.411+0000] {task_command.py:426} INFO - Running <TaskInstance: book_pipeline.bronze_to_silver manual__2026-06-03T07:54:30.217753+00:00 [running]> on host 42226a7b9d28
+[2026-06-03T10:09:48.497+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='book_pipeline' AIRFLOW_CTX_TASK_ID='bronze_to_silver' AIRFLOW_CTX_EXECUTION_DATE='2026-06-03T07:54:30.217753+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-03T07:54:30.217753+00:00'
+[2026-06-03T10:09:48.497+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-03T10:09:48.510+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-03T10:09:48.511+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', "cd /opt/project && echo 'Starting bronze_to_silver task for 2026-06-03' && python /opt/project/ingestion/batch/bronze_to_silver.py --ingest-date 2026-06-03"]
+[2026-06-03T10:09:48.520+0000] {subprocess.py:86} INFO - Output:
+[2026-06-03T10:09:48.521+0000] {subprocess.py:93} INFO - Starting bronze_to_silver task for 2026-06-03
+[2026-06-03T10:09:49.100+0000] {subprocess.py:93} INFO - /home/***/.local/lib/python3.12/site-packages/pyspark/bin/load-spark-env.sh: line 68: ps: command not found
+[2026-06-03T10:09:50.486+0000] {subprocess.py:93} INFO - Setting default log level to "WARN".
+[2026-06-03T10:09:50.487+0000] {subprocess.py:93} INFO - To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[2026-06-03T10:09:50.720+0000] {subprocess.py:93} INFO - 26/06/03 10:09:50 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-06-03T10:09:54.020+0000] {subprocess.py:93} INFO - Reading bronze data from: /opt/project/data/bronze/ingest_date=2026-06-03
+[2026-06-03T10:09:54.021+0000] {subprocess.py:93} INFO - Transforming bronze -> silver...
+[2026-06-03T10:09:54.021+0000] {subprocess.py:93} INFO - Running data quality validations...
+[2026-06-03T10:09:54.021+0000] {subprocess.py:93} INFO - Writing silver parquet to: /opt/project/data/silver
+[2026-06-03T10:09:54.021+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-06-03T10:09:54.022+0000] {subprocess.py:93} INFO -   File "/opt/project/ingestion/batch/bronze_to_silver.py", line 169, in <module>
+[2026-06-03T10:09:54.022+0000] {subprocess.py:93} INFO -     main()
+[2026-06-03T10:09:54.022+0000] {subprocess.py:93} INFO -   File "/opt/project/ingestion/batch/bronze_to_silver.py", line 161, in main
+[2026-06-03T10:09:54.022+0000] {subprocess.py:93} INFO -     .parquet(args.silver_path)
+[2026-06-03T10:09:54.022+0000] {subprocess.py:93} INFO -      ^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-03T10:09:54.023+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/pyspark/sql/readwriter.py", line 1721, in parquet
+[2026-06-03T10:09:54.023+0000] {subprocess.py:93} INFO -     self._jwrite.parquet(path)
+[2026-06-03T10:09:54.024+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/py4j/java_gateway.py", line 1314, in __call__
+[2026-06-03T10:09:54.024+0000] {subprocess.py:93} INFO -     args_command, temp_args = self._build_args(*args)
+[2026-06-03T10:09:54.024+0000] {subprocess.py:93} INFO -                               ^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-03T10:09:54.024+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/py4j/java_gateway.py", line 1283, in _build_args
+[2026-06-03T10:09:54.025+0000] {subprocess.py:93} INFO -     [get_command_part(arg, self.pool) for arg in new_args])
+[2026-06-03T10:09:54.025+0000] {subprocess.py:93} INFO -      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-03T10:09:54.025+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/py4j/protocol.py", line 298, in get_command_part
+[2026-06-03T10:09:54.025+0000] {subprocess.py:93} INFO -     command_part = REFERENCE_TYPE + parameter._get_object_id()
+[2026-06-03T10:09:54.026+0000] {subprocess.py:93} INFO -                                     ^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-03T10:09:54.026+0000] {subprocess.py:93} INFO - AttributeError: 'PosixPath' object has no attribute '_get_object_id'
+[2026-06-03T10:09:54.506+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-06-03T10:09:54.506+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-03T10:09:54.516+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-06-03T10:09:54.520+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=book_pipeline, task_id=bronze_to_silver, run_id=manual__2026-06-03T07:54:30.217753+00:00, execution_date=20260603T075430, start_date=20260603T100948, end_date=20260603T100954
+[2026-06-03T10:09:54.539+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 51 for task bronze_to_silver (Bash command failed. The command returned a non-zero exit code 1.; 2013)
+[2026-06-03T10:09:54.546+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-06-03T10:09:54.561+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-03T10:09:54.565+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

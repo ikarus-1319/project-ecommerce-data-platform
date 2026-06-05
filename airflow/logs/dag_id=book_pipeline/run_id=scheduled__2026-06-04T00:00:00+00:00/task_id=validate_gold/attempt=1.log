@@ -1,0 +1,28 @@
+[2026-06-05T00:20:05.197+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-05T00:20:05.429+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: book_pipeline.validate_gold scheduled__2026-06-04T00:00:00+00:00 [queued]>
+[2026-06-05T00:20:05.437+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: book_pipeline.validate_gold scheduled__2026-06-04T00:00:00+00:00 [queued]>
+[2026-06-05T00:20:05.441+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-05T00:20:05.457+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): validate_gold> on 2026-06-04 00:00:00+00:00
+[2026-06-05T00:20:05.462+0000] {standard_task_runner.py:63} INFO - Started process 7035 to run task
+[2026-06-05T00:20:05.465+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'book_pipeline', 'validate_gold', 'scheduled__2026-06-04T00:00:00+00:00', '--job-id', '95', '--raw', '--subdir', 'DAGS_FOLDER/book_pipeline_dag.py', '--cfg-path', '/tmp/tmp5z_hkx0i']
+[2026-06-05T00:20:05.466+0000] {standard_task_runner.py:91} INFO - Job 95: Subtask validate_gold
+[2026-06-05T00:20:05.511+0000] {task_command.py:426} INFO - Running <TaskInstance: book_pipeline.validate_gold scheduled__2026-06-04T00:00:00+00:00 [running]> on host 42226a7b9d28
+[2026-06-05T00:20:05.593+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='book_pipeline' AIRFLOW_CTX_TASK_ID='validate_gold' AIRFLOW_CTX_EXECUTION_DATE='2026-06-04T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-04T00:00:00+00:00'
+[2026-06-05T00:20:05.593+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-05T00:20:05.606+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-05T00:20:05.607+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', "cd /opt/project && echo 'Validating gold data for 2026-06-04' && python /opt/project/ingestion/batch/quality/validate_data.py --stage gold --ingest-date 2026-06-04"]
+[2026-06-05T00:20:05.614+0000] {subprocess.py:86} INFO - Output:
+[2026-06-05T00:20:05.615+0000] {subprocess.py:93} INFO - Validating gold data for 2026-06-04
+[2026-06-05T00:20:06.183+0000] {subprocess.py:93} INFO - /home/***/.local/lib/python3.12/site-packages/pyspark/bin/load-spark-env.sh: line 68: ps: command not found
+[2026-06-05T00:20:07.493+0000] {subprocess.py:93} INFO - Setting default log level to "WARN".
+[2026-06-05T00:20:07.494+0000] {subprocess.py:93} INFO - To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[2026-06-05T00:20:07.729+0000] {subprocess.py:93} INFO - 26/06/05 00:20:07 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-06-05T00:20:13.190+0000] {subprocess.py:93} INFO - Validating Gold analytics data at: /opt/project/data/gold
+[2026-06-05T00:20:13.190+0000] {subprocess.py:93} INFO - Gold validation passed: metrics look consistent.
+[2026-06-05T00:20:13.191+0000] {subprocess.py:93} INFO - Gold validation completed successfully.
+[2026-06-05T00:20:13.588+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-06-05T00:20:13.589+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-05T00:20:13.611+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=book_pipeline, task_id=validate_gold, run_id=scheduled__2026-06-04T00:00:00+00:00, execution_date=20260604T000000, start_date=20260605T002005, end_date=20260605T002013
+[2026-06-05T00:20:13.652+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-05T00:20:13.666+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-06-05T00:20:13.670+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
