@@ -16521,3 +16521,80 @@
 [2026-06-05T19:57:57.621+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:57:57.621+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2026-06-05T19:57:57.639+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:57:57.639+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
 [2026-06-05T19:57:57.675+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.098 seconds
+[2026-06-05T19:58:27.735+0000] {processor.py:161} INFO - Started process (PID=14137) to work on /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:58:27.735+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/book_pipeline_dag.py for tasks to queue
+[2026-06-05T19:58:27.737+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:58:27.737+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:58:27.747+0000] {processor.py:840} INFO - DAG(s) 'book_pipeline' retrieved from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:58:27.777+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:58:27.776+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-05T19:58:27.799+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:58:27.799+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
+[2026-06-05T19:58:27.855+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.126 seconds
+[2026-06-05T19:58:58.008+0000] {processor.py:161} INFO - Started process (PID=14139) to work on /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:58:58.008+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/book_pipeline_dag.py for tasks to queue
+[2026-06-05T19:58:58.010+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:58:58.010+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:58:58.020+0000] {processor.py:840} INFO - DAG(s) 'book_pipeline' retrieved from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:58:58.048+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:58:58.048+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-05T19:58:58.066+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:58:58.065+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
+[2026-06-05T19:58:58.083+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.081 seconds
+[2026-06-05T19:59:28.240+0000] {processor.py:161} INFO - Started process (PID=14141) to work on /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:59:28.241+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/book_pipeline_dag.py for tasks to queue
+[2026-06-05T19:59:28.244+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:59:28.243+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:59:28.256+0000] {processor.py:840} INFO - DAG(s) 'book_pipeline' retrieved from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:59:28.289+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:59:28.289+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-05T19:59:28.310+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:59:28.310+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
+[2026-06-05T19:59:28.335+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.104 seconds
+[2026-06-05T19:59:58.480+0000] {processor.py:161} INFO - Started process (PID=14143) to work on /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:59:58.481+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/book_pipeline_dag.py for tasks to queue
+[2026-06-05T19:59:58.483+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:59:58.483+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:59:58.494+0000] {processor.py:840} INFO - DAG(s) 'book_pipeline' retrieved from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T19:59:58.523+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:59:58.522+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-05T19:59:58.545+0000] {logging_mixin.py:188} INFO - [2026-06-05T19:59:58.545+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
+[2026-06-05T19:59:58.568+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.094 seconds
+[2026-06-05T20:00:28.725+0000] {processor.py:161} INFO - Started process (PID=14145) to work on /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:00:28.727+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/book_pipeline_dag.py for tasks to queue
+[2026-06-05T20:00:28.729+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:00:28.729+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:00:28.741+0000] {processor.py:840} INFO - DAG(s) 'book_pipeline' retrieved from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:00:28.782+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:00:28.782+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-05T20:00:28.805+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:00:28.805+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
+[2026-06-05T20:00:28.828+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.108 seconds
+[2026-06-05T20:00:58.973+0000] {processor.py:161} INFO - Started process (PID=14147) to work on /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:00:58.976+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/book_pipeline_dag.py for tasks to queue
+[2026-06-05T20:00:58.978+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:00:58.977+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:00:58.987+0000] {processor.py:840} INFO - DAG(s) 'book_pipeline' retrieved from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:00:59.016+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:00:59.016+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-05T20:00:59.037+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:00:59.037+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
+[2026-06-05T20:00:59.061+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.094 seconds
+[2026-06-05T20:01:29.209+0000] {processor.py:161} INFO - Started process (PID=14149) to work on /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:01:29.212+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/book_pipeline_dag.py for tasks to queue
+[2026-06-05T20:01:29.213+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:01:29.213+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:01:29.224+0000] {processor.py:840} INFO - DAG(s) 'book_pipeline' retrieved from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:01:29.253+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:01:29.253+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-05T20:01:29.281+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:01:29.281+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
+[2026-06-05T20:01:29.302+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.099 seconds
+[2026-06-05T20:01:59.456+0000] {processor.py:161} INFO - Started process (PID=14151) to work on /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:01:59.457+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/book_pipeline_dag.py for tasks to queue
+[2026-06-05T20:01:59.458+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:01:59.458+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:01:59.468+0000] {processor.py:840} INFO - DAG(s) 'book_pipeline' retrieved from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:01:59.497+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:01:59.496+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-05T20:01:59.514+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:01:59.514+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
+[2026-06-05T20:01:59.533+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.082 seconds
+[2026-06-05T20:02:29.688+0000] {processor.py:161} INFO - Started process (PID=14153) to work on /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:02:29.690+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/book_pipeline_dag.py for tasks to queue
+[2026-06-05T20:02:29.693+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:02:29.693+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:02:29.716+0000] {processor.py:840} INFO - DAG(s) 'book_pipeline' retrieved from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:02:29.765+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:02:29.765+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-05T20:02:29.800+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:02:29.800+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
+[2026-06-05T20:02:29.831+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.151 seconds
+[2026-06-05T20:02:59.979+0000] {processor.py:161} INFO - Started process (PID=14155) to work on /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:02:59.981+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/book_pipeline_dag.py for tasks to queue
+[2026-06-05T20:02:59.985+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:02:59.984+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:03:00.004+0000] {processor.py:840} INFO - DAG(s) 'book_pipeline' retrieved from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:03:00.045+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:03:00.045+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-05T20:03:00.073+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:03:00.073+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
+[2026-06-05T20:03:00.098+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.132 seconds
+[2026-06-05T20:03:30.239+0000] {processor.py:161} INFO - Started process (PID=14157) to work on /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:03:30.242+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/book_pipeline_dag.py for tasks to queue
+[2026-06-05T20:03:30.244+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:03:30.244+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:03:30.255+0000] {processor.py:840} INFO - DAG(s) 'book_pipeline' retrieved from /opt/airflow/dags/book_pipeline_dag.py
+[2026-06-05T20:03:30.288+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:03:30.287+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-05T20:03:30.306+0000] {logging_mixin.py:188} INFO - [2026-06-05T20:03:30.306+0000] {dag.py:3954} INFO - Setting next_dagrun for book_pipeline to 2026-06-05 00:00:00+00:00, run_after=2026-06-06 00:00:00+00:00
+[2026-06-05T20:03:30.328+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/book_pipeline_dag.py took 0.098 seconds
